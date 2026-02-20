@@ -1,5 +1,5 @@
 [project]
-name = "ejemplo-fi"
+name = "ejemplos_renta_fija"
 version = "0.1.0"
 description = "Ejemplos de renta fija"
 authors = [{ name = "Orlando Calvo", email = "iamorlando@gmail.com" }]
